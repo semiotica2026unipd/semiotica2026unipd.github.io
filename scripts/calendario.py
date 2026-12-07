@@ -20,6 +20,8 @@ HANDOUTS = {
     '2026-10-20': ('Sintassi', 'https://drive.google.com/file/d/1onRYSO_3iR3xDVc-IYt6A206Kf-RRslL/view?usp=sharing'),
     '2026-10-21': ('Sintassi', 'https://drive.google.com/file/d/1onRYSO_3iR3xDVc-IYt6A206Kf-RRslL/view?usp=sharing'),
     '2026-10-27': ('Sintassi', 'https://drive.google.com/file/d/1onRYSO_3iR3xDVc-IYt6A206Kf-RRslL/view?usp=sharing'),
+    '2026-10-28': ('Semantica', 'https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing'),
+    '2026-11-02': ('Semantica', 'https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing'),
 }
 with (ROOT/'_data/calendario.csv').open(encoding='utf-8',newline='') as f:
     events = sorted(csv.DictReader(f),key=lambda row:row['data'] or '9999-12-31')

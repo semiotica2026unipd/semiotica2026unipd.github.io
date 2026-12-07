@@ -123,7 +123,7 @@
 <td class="data-cell" headers="cal-data">Mercoledì 28 ottobre</td>
 <td class="argomento-cell" headers="cal-argomento">Semantica: le condizioni di verità e i mondi possibili; arbitrarietà e iconicità; “How to Speak” di Patrick Winston (<a href="https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/pages/how-to-speak/">video</a>; <a href="https://drive.google.com/file/d/1dfZ6TLcSSedrFgUZdd71Z9TOuFXToZ8D/view?usp=sharing">traduzione della trascrizione</a>)</td>
 <td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Mercoledì 28 ottobre — non disponibili" title="Slide — Mercoledì 28 ottobre — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa" rowspan="2"><a class="material-icon" href="https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing" aria-label="Semantica" title="Semantica"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 3 e 4.</span></td>
 </tr>
@@ -132,7 +132,6 @@
 <td class="data-cell" headers="cal-data">Lunedì 2 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Semantica e pragmatica. Condizioni di verità, conseguenza logica e informazioni condivise</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1d3W-AVkOiMBqLNwGemzpkM3Et6LzwOvv/view?usp=sharing" aria-label="Materiali — Lezione del 2 novembre" title="Materiali — Lezione del 2 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>

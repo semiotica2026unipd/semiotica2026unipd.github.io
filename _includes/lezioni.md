@@ -134,6 +134,7 @@ Mercoledì 28 ottobre 2026
 
 - [How to Speak — video](https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/pages/how-to-speak/)
 - [Traduzione italiana della trascrizione — PDF](https://drive.google.com/file/d/1dfZ6TLcSSedrFgUZdd71Z9TOuFXToZ8D/view?usp=sharing)
+- [Dispensa: Semantica](https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing)
 
 :::
 
@@ -147,6 +148,7 @@ Lunedì 2 novembre 2026
 
 
 - [Slide – Semantica e pragmatica](https://drive.google.com/file/d/1d3W-AVkOiMBqLNwGemzpkM3Et6LzwOvv/view?usp=sharing)
+- [Dispensa: Semantica](https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing)
 
 :::
 
