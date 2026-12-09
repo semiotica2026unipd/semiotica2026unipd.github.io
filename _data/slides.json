@@ -162,5 +162,31 @@
         "text": "Slide – Comunicazione animale"
       }
     ]
+  },
+  {
+    "id": "sociolinguistica-1",
+    "title": "Lezione del 1° dicembre",
+    "dates": [
+      "2026-12-01"
+    ],
+    "files": [
+      {
+        "href": "https://drive.google.com/file/d/1qFcy5HegAnJDYKr4YeKHa2zClexdROGM/view?usp=sharing",
+        "text": "Slide – Sociolinguistica I"
+      }
+    ]
+  },
+  {
+    "id": "sociolinguistica-2",
+    "title": "Lezione del 9 dicembre",
+    "dates": [
+      "2026-12-09"
+    ],
+    "files": [
+      {
+        "href": "https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing",
+        "text": "Slide – Sociolinguistica II"
+      }
+    ]
   }
 ]

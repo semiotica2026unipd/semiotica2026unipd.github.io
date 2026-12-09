@@ -233,3 +233,29 @@ Mercoledì 25 novembre 2026
 - [Slide – Comunicazione animale](https://drive.google.com/file/d/1zCPoVnuXYmouK7brsB51P_10XxjgI4A_/view?usp=sharing)
 
 :::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Martedì 1 dicembre 2026
+:::
+
+## Lezione del 1° dicembre. Sociolinguistica {#sociolinguistica-1}
+
+
+
+- [Slide – Sociolinguistica I](https://drive.google.com/file/d/1qFcy5HegAnJDYKr4YeKHa2zClexdROGM/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Mercoledì 9 dicembre 2026
+:::
+
+## Lezione del 9 dicembre. Modelli di propaganda {#sociolinguistica-2}
+
+
+
+- [Slide – Sociolinguistica II](https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing)
+
+:::
