@@ -239,7 +239,7 @@ Mercoledì 25 novembre 2026
 Martedì 1 dicembre 2026
 :::
 
-## Lezione del 1° dicembre. Sociolinguistica {#sociolinguistica-1}
+## Lezione del 1° dicembre. Sociolinguistica I {#sociolinguistica-1}
 
 
 
@@ -252,7 +252,7 @@ Martedì 1 dicembre 2026
 Mercoledì 9 dicembre 2026
 :::
 
-## Lezione del 9 dicembre. Modelli di propaganda {#sociolinguistica-2}
+## Lezione del 9 dicembre. Sociolinguistica II e modelli di propaganda {#sociolinguistica-2}
 
 
 

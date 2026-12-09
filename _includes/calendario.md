@@ -236,7 +236,7 @@
 </tr>
 <tr data-date="2026-12-01">
 <td class="data-cell" headers="cal-data">Martedì 1 dicembre</td>
-<td class="argomento-cell" headers="cal-argomento">Sociolinguistica</td>
+<td class="argomento-cell" headers="cal-argomento">Sociolinguistica I</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1qFcy5HegAnJDYKr4YeKHa2zClexdROGM/view?usp=sharing" aria-label="Materiali — Lezione del 1° dicembre" title="Materiali — Lezione del 1° dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
@@ -269,7 +269,7 @@
 </tr>
 <tr data-date="2026-12-09">
 <td class="data-cell" headers="cal-data">Mercoledì 9 dicembre</td>
-<td class="argomento-cell" headers="cal-argomento">Modelli di propaganda</td>
+<td class="argomento-cell" headers="cal-argomento">Sociolinguistica II e modelli di propaganda</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing" aria-label="Materiali — Lezione del 9 dicembre" title="Materiali — Lezione del 9 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
