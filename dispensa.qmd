@@ -2,7 +2,7 @@
 title: "Dispensa"
 ---
 
-I capitoli della dispensa saranno pubblicati progressivamente durante il corso.
+La dispensa è completa. Sono disponibili il [PDF unico con tutta la dispensa](https://drive.google.com/file/d/1m9EpMpL7tXCe57xsWy9V45esMoa7AFLu/view?usp=sharing) e i singoli capitoli.
 
 ::: {.chapters}
 - [Introduzione](dispensa/introduzione.pdf)
@@ -10,4 +10,9 @@ I capitoli della dispensa saranno pubblicati progressivamente durante il corso.
 - [Fonetica e fonologia](https://drive.google.com/file/d/1VSAiWJR47NwWqO8ea8SnKoOlh4Zw1bGx/view?usp=sharing)
 - [Sintassi](https://drive.google.com/file/d/1onRYSO_3iR3xDVc-IYt6A206Kf-RRslL/view?usp=sharing)
 - [Semantica](https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing)
+- [Pragmatica](https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing)
+- [Pragmatica e domande](https://drive.google.com/file/d/1oieonSgkWPYE4nNpWklcow7NKIrupAPg/view?usp=sharing)
+- [Comunicazione animale](https://drive.google.com/file/d/17Em0Vp0r-T-I5xpETdi15afvBox5oqsd/view?usp=sharing)
+- [Il significato della musica](https://drive.google.com/file/d/1ZAa7VW4cj5c4FCn1hZ9hQ-YhA-DC3KD-/view?usp=sharing)
+- [Sociolinguistica](https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing)
 :::

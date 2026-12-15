@@ -156,7 +156,7 @@
 <td class="data-cell" headers="cal-data">Lunedì 9 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Pragmatica 1. Significato letterale, massime di Grice e implicature conversazionali</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1Sc3qjRj06siBquEpIBTXDji_NKZLEboF/view?usp=sharing" aria-label="Materiali — Lezione del 9 novembre" title="Materiali — Lezione del 9 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa" rowspan="2"><a class="material-icon" href="https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing" aria-label="Pragmatica" title="Pragmatica"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -164,7 +164,6 @@
 <td class="data-cell" headers="cal-data">Martedì 10 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Pragmatica 2. Implicature scalari, teoria della mente e domanda in discussione</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1tcRqZyStQLInKLIeuomvvY5FHEDyLrqp/view?usp=sharing" aria-label="Materiali — Lezione del 10 novembre" title="Materiali — Lezione del 10 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"><a href="https://drive.google.com/file/d/1ZGBnDd06vz8fk_8e-kh3W-9YQUCluRQ0/view?usp=sharing" aria-label="Correzione – La gara di Lea"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span> Correzione</a></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -181,7 +180,7 @@
 <td class="data-cell" headers="cal-data">Lunedì 16 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Pragmatica 3. Le domande implicite e la massima di Relazione</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1tcRqZyStQLInKLIeuomvvY5FHEDyLrqp/view?usp=sharing" aria-label="Materiali — Lezione del 16 novembre" title="Materiali — Lezione del 16 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><a class="material-icon" href="https://drive.google.com/file/d/1oieonSgkWPYE4nNpWklcow7NKIrupAPg/view?usp=sharing" aria-label="Pragmatica e domande" title="Pragmatica e domande"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -206,14 +205,13 @@
 <td class="data-cell" headers="cal-data">Lunedì 23 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Il significato della musica</td>
 <td class="slides-cell" headers="cal-slides" rowspan="2"><a class="material-icon" href="https://drive.google.com/file/d/16pRAtzGFPs30VT_4wjw1ZmnUJCH28iu7/view?usp=sharing" aria-label="Materiali — Lezioni del 23 e 24 novembre" title="Materiali — Lezioni del 23 e 24 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa" rowspan="2"><a class="material-icon" href="https://drive.google.com/file/d/1ZAa7VW4cj5c4FCn1hZ9hQ-YhA-DC3KD-/view?usp=sharing" aria-label="Il significato della musica" title="Il significato della musica"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 7 e 8.</span></td>
 </tr>
 <tr data-date="2026-11-24">
 <td class="data-cell" headers="cal-data">Martedì 24 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Il significato della musica</td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -221,7 +219,7 @@
 <td class="data-cell" headers="cal-data">Mercoledì 25 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Comunicazione animale</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1zCPoVnuXYmouK7brsB51P_10XxjgI4A_/view?usp=sharing" aria-label="Materiali — Lezione del 25 novembre" title="Materiali — Lezione del 25 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><a class="material-icon" href="https://drive.google.com/file/d/17Em0Vp0r-T-I5xpETdi15afvBox5oqsd/view?usp=sharing" aria-label="Comunicazione animale" title="Comunicazione animale"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -238,7 +236,7 @@
 <td class="data-cell" headers="cal-data">Martedì 1 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Sociolinguistica I</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1qFcy5HegAnJDYKr4YeKHa2zClexdROGM/view?usp=sharing" aria-label="Materiali — Lezione del 1° dicembre" title="Materiali — Lezione del 1° dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><a class="material-icon" href="https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing" aria-label="Sociolinguistica" title="Sociolinguistica"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
@@ -271,7 +269,7 @@
 <td class="data-cell" headers="cal-data">Mercoledì 9 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Sociolinguistica II e modelli di propaganda</td>
 <td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing" aria-label="Materiali — Lezione del 9 dicembre" title="Materiali — Lezione del 9 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
-<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><a class="material-icon" href="https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing" aria-label="Sociolinguistica" title="Sociolinguistica"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></a></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>

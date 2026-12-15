@@ -162,6 +162,7 @@ Lunedì 9 novembre 2026
 
 
 - [Slide – Pragmatica 1](https://drive.google.com/file/d/1Sc3qjRj06siBquEpIBTXDji_NKZLEboF/view?usp=sharing)
+- [Dispensa: Pragmatica](https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing)
 
 :::
 
@@ -176,6 +177,7 @@ Martedì 10 novembre 2026
 
 - [Slide – Pragmatica 2 rivista](https://drive.google.com/file/d/1tcRqZyStQLInKLIeuomvvY5FHEDyLrqp/view?usp=sharing)
 - [Correzione – La gara di Lea](https://drive.google.com/file/d/1ZGBnDd06vz8fk_8e-kh3W-9YQUCluRQ0/view?usp=sharing)
+- [Dispensa: Pragmatica](https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing)
 
 :::
 
@@ -189,6 +191,7 @@ Lunedì 16 novembre 2026
 
 
 - [Slide – Pragmatica 2 rivista](https://drive.google.com/file/d/1tcRqZyStQLInKLIeuomvvY5FHEDyLrqp/view?usp=sharing)
+- [Dispensa: Pragmatica e domande](https://drive.google.com/file/d/1oieonSgkWPYE4nNpWklcow7NKIrupAPg/view?usp=sharing)
 
 :::
 
@@ -218,6 +221,7 @@ Lunedì 23 novembre: Il significato della musica
 Martedì 24 novembre: Il significato della musica
 
 - [Slide – Il significato della musica](https://drive.google.com/file/d/16pRAtzGFPs30VT_4wjw1ZmnUJCH28iu7/view?usp=sharing)
+- [Dispensa: Il significato della musica](https://drive.google.com/file/d/1ZAa7VW4cj5c4FCn1hZ9hQ-YhA-DC3KD-/view?usp=sharing)
 
 :::
 
@@ -231,6 +235,7 @@ Mercoledì 25 novembre 2026
 
 
 - [Slide – Comunicazione animale](https://drive.google.com/file/d/1zCPoVnuXYmouK7brsB51P_10XxjgI4A_/view?usp=sharing)
+- [Dispensa: Comunicazione animale](https://drive.google.com/file/d/17Em0Vp0r-T-I5xpETdi15afvBox5oqsd/view?usp=sharing)
 
 :::
 
@@ -244,6 +249,7 @@ Martedì 1 dicembre 2026
 
 
 - [Slide – Sociolinguistica I](https://drive.google.com/file/d/1qFcy5HegAnJDYKr4YeKHa2zClexdROGM/view?usp=sharing)
+- [Dispensa: Sociolinguistica](https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing)
 
 :::
 
@@ -257,5 +263,6 @@ Mercoledì 9 dicembre 2026
 
 
 - [Slide – Sociolinguistica II](https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing)
+- [Dispensa: Sociolinguistica](https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing)
 
 :::

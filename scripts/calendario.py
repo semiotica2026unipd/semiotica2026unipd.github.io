@@ -22,6 +22,14 @@ HANDOUTS = {
     '2026-10-27': ('Sintassi', 'https://drive.google.com/file/d/1onRYSO_3iR3xDVc-IYt6A206Kf-RRslL/view?usp=sharing'),
     '2026-10-28': ('Semantica', 'https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing'),
     '2026-11-02': ('Semantica', 'https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing'),
+    '2026-11-09': ('Pragmatica', 'https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing'),
+    '2026-11-10': ('Pragmatica', 'https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing'),
+    '2026-11-16': ('Pragmatica e domande', 'https://drive.google.com/file/d/1oieonSgkWPYE4nNpWklcow7NKIrupAPg/view?usp=sharing'),
+    '2026-11-23': ('Il significato della musica', 'https://drive.google.com/file/d/1ZAa7VW4cj5c4FCn1hZ9hQ-YhA-DC3KD-/view?usp=sharing'),
+    '2026-11-24': ('Il significato della musica', 'https://drive.google.com/file/d/1ZAa7VW4cj5c4FCn1hZ9hQ-YhA-DC3KD-/view?usp=sharing'),
+    '2026-11-25': ('Comunicazione animale', 'https://drive.google.com/file/d/17Em0Vp0r-T-I5xpETdi15afvBox5oqsd/view?usp=sharing'),
+    '2026-12-01': ('Sociolinguistica', 'https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing'),
+    '2026-12-09': ('Sociolinguistica', 'https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing'),
 }
 with (ROOT/'_data/calendario.csv').open(encoding='utf-8',newline='') as f:
     events = sorted(csv.DictReader(f),key=lambda row:row['data'] or '9999-12-31')
