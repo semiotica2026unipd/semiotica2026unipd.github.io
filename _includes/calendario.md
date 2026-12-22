@@ -324,9 +324,9 @@
 <td class="compiti-cell" headers="cal-compiti"></td>
 </tr>
 <tr data-date="2027-01-11" class="week-start">
-<td class="settimana-cell" headers="cal-settimana" rowspan="2">16</td>
+<td class="settimana-cell" headers="cal-settimana" rowspan="3">16</td>
 <td class="data-cell" headers="cal-data">Lunedì 11 gennaio</td>
-<td class="argomento-cell" headers="cal-argomento">Ripasso</td>
+<td class="argomento-cell" headers="cal-argomento">No lezione — il ripasso è spostato a martedì 12 gennaio</td>
 <td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Lunedì 11 gennaio — non disponibili" title="Slide — Lunedì 11 gennaio — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
@@ -334,8 +334,25 @@
 </tr>
 <tr data-date="2027-01-12">
 <td class="data-cell" headers="cal-data">Martedì 12 gennaio</td>
-<td class="argomento-cell" headers="cal-argomento">Simulazione d’esame</td>
+<td class="argomento-cell" headers="cal-argomento">Ripasso</td>
 <td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Martedì 12 gennaio — non disponibili" title="Slide — Martedì 12 gennaio — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="esercizi-cell" headers="cal-esercizi"></td>
+<td class="compiti-cell" headers="cal-compiti"></td>
+</tr>
+<tr data-date="2027-01-13">
+<td class="data-cell" headers="cal-data">Mercoledì 13 gennaio</td>
+<td class="argomento-cell" headers="cal-argomento">Simulazione d’esame</td>
+<td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Mercoledì 13 gennaio — non disponibili" title="Slide — Mercoledì 13 gennaio — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
+<td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
+<td class="esercizi-cell" headers="cal-esercizi"></td>
+<td class="compiti-cell" headers="cal-compiti"></td>
+</tr>
+<tr data-date="2027-01-18" class="week-start">
+<td class="settimana-cell" headers="cal-settimana" rowspan="1">17</td>
+<td class="data-cell" headers="cal-data">Lunedì 18 gennaio</td>
+<td class="argomento-cell" headers="cal-argomento">Correzione della simulazione e ultimo ripasso, solo se c’è interesse</td>
+<td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Lunedì 18 gennaio — non disponibili" title="Slide — Lunedì 18 gennaio — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>

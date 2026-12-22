@@ -4,7 +4,21 @@ title: "Esame"
 
 ## Modalità
 
-La prova scritta si svolge al computer e dura al massimo due ore. Sono previste domande chiuse e domande aperte bonus.
+Quasi sicuramente la prova scritta si svolgerà al computer. La conferma arriverà a metà gennaio, ma la struttura sarà la stessa in ogni caso. La prova dura al massimo due ore.
+
+La prima parte è fatta di domande chiuse, divise in cinque fasce di difficoltà crescente. Ogni fascia vale un certo numero di punti, per un totale di 30.
+
+| Fascia | Punti |
+|---|---|
+| Facile | 18 |
+| Medio-facile | 6 |
+| Media | 3 |
+| Difficile | 2 |
+| Molto difficile | 1 |
+
+I punti si sommano e le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
+
+La seconda parte è una domanda aperta. Viene letta per chi ha almeno 28 nelle domande chiuse, e una buona risposta vale la lode.
 
 ## Programma
 
@@ -13,6 +27,57 @@ Il programma d’esame comprende:
 - le dispense del corso;
 - Domaneschi, Filippo e Carlo Penco (2016). *Come non detto. Usi e abusi dei sottintesi*. Roma-Bari: Laterza;
 - Moro, Andrea (2017). *Le lingue impossibili*. Edizione italiana a cura di Nicola Del Maschio. Milano: Raffaello Cortina Editore.
+
+Le domande chiuse riguardano soprattutto le dispense; al massimo una o due toccano qualcosa di molto generale dei libri. I due libri vanno conosciuti in molto minor dettaglio, come detto a lezione. Le nozioni importanti sono nelle tabelle più sotto, capitolo per capitolo.
+
+## Come prepararsi
+
+Conviene partire dalle dispense e dagli specchietti «Riepilogo e nozioni importanti» alla fine dei capitoli.
+
+Rileggere e sottolineare è solo una parte della preparazione a un esame. L’altra parte è lavorare attivamente sul materiale: interrogarsi da soli, inventarsi delle domande e rispondere, organizzare le nozioni in una mappa, rifare gli esercizi senza guardare le soluzioni (si veda ad esempio \[1\], \[2\] qui sotto).
+
+Per i capitoli che hanno esercizi, è importante saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] qui sotto).
+
+\[1\] [Studying 101: Study smarter not harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/)
+
+\[2\] [Ripasso per l’esame finale di un corso universitario di linguistica](https://users.castle.unc.edu/~jlsmith/ling200/review-final.html)
+
+\[3\] [Study tips for linguistics classes](https://pressbooks.openedmb.ca/wordandsentencestructures/chapter/study-tips-for-linguistics-classes/)
+
+## I due libri: nozioni importanti
+
+### *Le lingue impossibili*
+
+| Capitolo | Nozioni |
+|---|---|
+| 1. Imparare dall’impossibile | Lingue possibili e lingue impossibili; i limiti della variazione fra le lingue; il linguaggio non è una convenzione; sintassi umana e comunicazione animale |
+| 2. Cogliere la mente «staminale» | Grammatica esplicita; lingua possibile come lingua che un bambino può acquisire; principi e parametri; l’esperienza come innesco |
+| 3. Frasi come fiocchi di neve | Struttura gerarchica e ordine lineare; ricorsività; linearizzazione; nessuna proto-sintassi |
+| 4. Il setaccio irragionevole | Restrizioni sul movimento; restrizioni che né la logica né la comunicazione spiegano; il ruolo della gerarchia |
+| 5. I confini di Babele | Dipendenze lineari e gerarchiche; area di Broca; l’esperimento con le regole impossibili; autonomia della sintassi |
+| 6. Intermezzo, o cosa esiste quando esiste un albero? | La struttura sintattica è reale; gli esperimenti sui costituenti; le lingue impossibili sono reali quanto quelle possibili |
+| 7. Verso la fonte dell’ordine | Infinità discreta in musica e matematica; neuroni specchio e teorie motorie, e la critica di Moro; analogia e anomalia |
+| 8. Il suono del pensiero | Onde sonore e onde elettriche; l’esperimento sulla lettura silenziosa; il suono non basta; lingue dei segni |
+| 9. Il temporale inverso | Descrivere e spiegare perché l’ordine lineare non conta; exaptation; genetica del linguaggio |
+| 10. Meglio di possibili: lingue artificiali | Lingue artificiali; possibile non vuol dire ottimale; ambiguità e ridondanza non sono difetti |
+| 11. Uno sguardo più da vicino negli occhi della tartaruga | Struttura e uso creativo; le domande aperte; «siamo parte dei dati» |
+
+### *Come non detto*
+
+| Capitolo | Nozioni |
+|---|---|
+| 1. Dare per scontato | Stereotipi e competenza lessicale; frame, script, valori di default; stereotipi nella pubblicità; il valore negativo degli stereotipi; presupposizioni (attivatori, test della negazione, uso persuasivo) |
+| 2. Dare a intendere | Detto e comunicato; cooperazione e massime di Grice; implicature conversazionali e convenzionali; le funzioni dell’implicito; cancellabilità; metafore concettuali |
+| 3. Dire | Contesto stretto e contesto ampio; deissi; ambiguità lessicale e sintattica; vaghezza; mitigazione |
+| 4. Fare | Dire è fare (Austin); condizioni di felicità; direzione di adattamento e sincerità (Searle); menzogna; atti linguistici indiretti; cortesia |
+| 5. Dare ragioni | Deduzione, induzione, abduzione; errori di ragionamento, Wason e l’effetto del contesto; fallacie formali; fallacie informali (di rilevanza, post hoc, falso dilemma) |
+| 6. Capire | La «cassetta degli attrezzi»; comunicare è dare indizi per fare inferenze; Sistema 1 e Sistema 2; l’analisi di uno spot |
+
+## La domanda aperta
+
+Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiede probabilmente di rifletterci e di andare oltre. Un esempio:
+
+> Alla fine del capitolo 6 Moro dice che le lingue impossibili non sono meno reali di quelle possibili, perché servono a circoscrivere e a capire la facoltà umana del linguaggio. Si discuta questa affermazione e la si metta in relazione con gli errori di ragionamento descritti in *Come non detto*, capitolo 5. Ci aspettiamo errori di ragionamento di ogni genere dagli esseri umani?
 
 ## Attività di gruppo e voto finale
 
