@@ -1,6 +1,7 @@
 ```{=html}
 <div class="course-news">
 <ul id="news-list">
+<li><time datetime="2026-12-22">22 dicembre 2026</time>: La sezione <a href="https://semiotica2026unipd.github.io/esame.html">Esame</a> è stata aggiornata con le indicazioni per lo studio.</li>
 <li><time datetime="2026-12-15">15 dicembre 2026</time>: La dispensa è completa. Nella pagina <a href="https://semiotica2026unipd.github.io/dispensa.html">Dispensa</a> ci sono tutti i capitoli nella versione aggiornata, compresi quelli nuovi (Pragmatica, Pragmatica e domande, Comunicazione animale, Il significato della musica, Sociolinguistica), e il PDF unico con tutta la dispensa.</li>
 <li><time datetime="2026-12-07">7 dicembre 2026</time>: È disponibile il capitolo della dispensa su <a href="https://drive.google.com/file/d/1dpY62rV0bF7cYgh0xVonU7kbzurIOCxR/view?usp=sharing">Semantica</a>, collegato anche nel calendario alle lezioni del 28 ottobre e del 2 novembre e nella sezione Lezioni. Come gli altri capitoli, è da ritenersi quasi definitivo, ma può ancora subire qualche variazione. La dispensa definitiva completa sarà disponibile entro mercoledì 16 dicembre.</li>
 <li><time datetime="2026-11-24">24 novembre 2026</time>: Il calendario di fine corso è aggiornato. Le lezioni si concludono mercoledì 16 dicembre, prima della pausa natalizia. A gennaio ci saranno una lezione di ripasso, lunedì 11, e una simulazione d’esame, martedì 12.</li>
