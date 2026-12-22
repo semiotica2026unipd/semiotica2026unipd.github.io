@@ -6,19 +6,27 @@ title: "Esame"
 
 Quasi sicuramente la prova scritta si svolgerà al computer. La conferma arriverà a metà gennaio, ma la struttura sarà la stessa in ogni caso. La prova dura al massimo due ore.
 
-La prima parte è fatta di domande chiuse, divise in cinque fasce di difficoltà crescente. Facendo tutto giusto fino a una certa fascia, si arriva al voto indicato.
+```{=html}
+<div class="esame-schema">
+  <p class="esame-parte">Prima parte · domande chiuse, in cinque fasce di difficoltà crescente</p>
+  <div class="esame-riga esame-testa" aria-hidden="true"><span>Fascia</span><span>Punti</span><span></span><span>Si arriva a</span></div>
+  <ol class="esame-fasce">
+    <li class="esame-riga" style="--da:0;--a:18"><span class="nome">Facile</span><span class="punti">18<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>18</span></li>
+    <li class="esame-riga" style="--da:18;--a:24"><span class="nome">Medio-facile</span><span class="punti">6<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>24</span></li>
+    <li class="esame-riga" style="--da:24;--a:27"><span class="nome">Media</span><span class="punti">3<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>27</span></li>
+    <li class="esame-riga" style="--da:27;--a:29"><span class="nome">Difficile</span><span class="punti">2<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>29</span></li>
+    <li class="esame-riga" style="--da:29;--a:30"><span class="nome">Molto difficile</span><span class="punti">1<span class="unita"> punto</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>30</span></li>
+  </ol>
+  <p class="esame-nota">«Si arriva a» è il voto di chi fa tutto giusto fino a quella fascia. In scuro, i punti della fascia.</p>
+  <p class="esame-parte">Seconda parte · una domanda aperta</p>
+  <div class="esame-riga esame-aperta"><span class="nome">Domanda aperta</span><span class="punti"></span><span class="traccia" aria-hidden="true"><span class="vuoto"></span><span class="da28"></span></span><span class="voto lode">lode</span></div>
+  <p class="esame-nota">Viene letta per chi ha almeno 28 nelle domande chiuse. Una buona risposta vale la lode.</p>
+</div>
+```
 
-| Fascia | Si arriva a |
-|---|---|
-| Facile | 18 |
-| Medio-facile | 24 |
-| Media | 27 |
-| Difficile | 29 |
-| Molto difficile | 30 |
+Le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
 
-I punti si sommano e le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
-
-La seconda parte è una domanda aperta. Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre (un esempio è [più sotto](#la-domanda-aperta)). Viene letta per chi ha almeno 28 nelle domande chiuse, e una buona risposta vale la lode.
+La domanda aperta può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre (un esempio è [più sotto](#la-domanda-aperta)).
 
 ## Programma
 
@@ -56,6 +64,8 @@ Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obie
 | 10. Meglio di possibili: lingue artificiali | Lingue artificiali; possibile non vuol dire ottimale; ambiguità e ridondanza non sono difetti |
 | 11. Uno sguardo più da vicino negli occhi della tartaruga | Struttura e uso creativo; le domande aperte; «siamo parte dei dati» |
 
+: {tbl-colwidths="[32,68]"}
+
 ### *Come non detto*
 
 | Capitolo | Nozioni |
@@ -66,6 +76,8 @@ Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obie
 | 4. Fare | Dire è fare (Austin); condizioni di felicità; direzione di adattamento e sincerità (Searle); menzogna; atti linguistici indiretti; cortesia |
 | 5. Dare ragioni | Deduzione, induzione, abduzione; errori di ragionamento, Wason e l’effetto del contesto; fallacie formali; fallacie informali (di rilevanza, post hoc, falso dilemma) |
 | 6. Capire | La «cassetta degli attrezzi»; comunicare è dare indizi per fare inferenze; Sistema 1 e Sistema 2; l’analisi di uno spot |
+
+: {tbl-colwidths="[32,68]"}
 
 ## La domanda aperta
 

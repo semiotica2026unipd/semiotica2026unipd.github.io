@@ -140,3 +140,31 @@ a.material-icon:hover { background: #f0e7f0; border-radius: .25rem; }
 #news-more, #news-less { color: #813381; background: #fff; border: 1px solid #813381; border-radius: .25rem; padding: .45rem .9rem; font: inherit; cursor: pointer; }
 #news-more:hover, #news-less:hover { background: #f0e7f0; }
 @media print { .course-news li[hidden] { display: list-item !important; } #news-more, #news-less { display: none; } }
+.esame-schema { max-width: 780px; margin: 1.3rem 0 1.5rem; padding: 1.1rem 1.3rem .9rem; border: 1px solid #dedede; border-radius: 10px; background: #fafafa; }
+.esame-parte { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #5a5a5a; margin: 0 0 .5rem; }
+.esame-nota + .esame-parte { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid #dedede; }
+.esame-riga { display: grid; grid-template-columns: 8.5rem 3.2rem 1fr 5.2rem; align-items: center; column-gap: .9rem; padding: .28rem 0; }
+.esame-testa { font-size: .8rem; color: #717171; padding-bottom: .1rem; white-space: nowrap; }
+.esame-testa span:nth-child(2), .esame-testa span:last-child, .esame-riga .punti, .esame-riga .voto { text-align: right; }
+.esame-fasce { list-style: none; margin: 0; padding: 0; }
+.esame-riga .punti { color: #1f7575; font-weight: 600; font-variant-numeric: tabular-nums; }
+.esame-riga .unita { display: none; }
+.esame-riga .traccia { display: flex; height: 1.1rem; background: #e6ecec; border-radius: 999px; overflow: hidden; }
+.esame-riga .gia { width: calc(var(--da) / 30 * 100%); background: #a8d5d5; }
+.esame-riga .nuovo { width: calc((var(--a) - var(--da)) / 30 * 100%); background: #339898; }
+.esame-riga .vuoto { width: calc(28 / 30 * 100%); }
+.esame-riga .da28 { width: calc(2 / 30 * 100%); background: #993399; }
+.esame-riga .voto { font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+.esame-riga .arriva { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.esame-riga .voto.lode { font-size: 1.05rem; color: #813381; }
+.esame-nota { font-size: .88rem; color: #5a5a5a; margin: .45rem 0 0; }
+@media (max-width: 575px) {
+  .esame-schema { padding: .9rem .9rem .8rem; }
+  .esame-riga { grid-template-columns: 1fr 6.8rem; row-gap: .15rem; padding: .4rem 0; }
+  .esame-riga .arriva { position: static; width: auto; height: auto; overflow: visible; clip: auto; font-size: .75rem; font-weight: 400; color: #717171; }
+  .esame-riga .unita { display: inline; font-weight: 400; }
+  .esame-riga .punti { font-size: .9rem; }
+  .esame-riga .punti:empty { display: none; }
+  .esame-aperta .nome { grid-column: 1 / -1; }
+  .esame-testa { display: none; }
+}
