@@ -6,27 +6,29 @@ title: "Esame"
 
 Quasi sicuramente la prova scritta si svolgerà al computer. La conferma arriverà a metà gennaio, ma la struttura sarà la stessa in ogni caso. La prova dura al massimo due ore.
 
+La prova è fatta di un corpo di domande chiuse e di una domanda aperta.
+
 ```{=html}
 <div class="esame-schema">
-  <p class="esame-parte">Prima parte · domande chiuse, in cinque fasce di difficoltà crescente</p>
+  <p class="esame-parte">Corpo dell’esame · domande chiuse, in cinque fasce di difficoltà crescente</p>
   <div class="esame-riga esame-testa" aria-hidden="true"><span>Fascia</span><span>Punti</span><span></span><span>Si arriva a</span></div>
   <ol class="esame-fasce">
-    <li class="esame-riga" style="--da:0;--a:18"><span class="nome">Facile</span><span class="punti">18<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>18</span></li>
-    <li class="esame-riga" style="--da:18;--a:24"><span class="nome">Medio-facile</span><span class="punti">6<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>24</span></li>
-    <li class="esame-riga" style="--da:24;--a:27"><span class="nome">Media</span><span class="punti">3<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>27</span></li>
+    <li class="esame-riga" style="--da:0;--a:18"><span class="nome">Facile o media</span><span class="punti">18<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>18</span></li>
+    <li class="esame-riga" style="--da:18;--a:24"><span class="nome">Media</span><span class="punti">6<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>24</span></li>
+    <li class="esame-riga" style="--da:24;--a:27"><span class="nome">Medio-difficile</span><span class="punti">3<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>27</span></li>
     <li class="esame-riga" style="--da:27;--a:29"><span class="nome">Difficile</span><span class="punti">2<span class="unita"> punti</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>29</span></li>
     <li class="esame-riga" style="--da:29;--a:30"><span class="nome">Molto difficile</span><span class="punti">1<span class="unita"> punto</span></span><span class="traccia" aria-hidden="true"><span class="gia"></span><span class="nuovo"></span></span><span class="voto"><span class="arriva">si arriva a </span>30</span></li>
   </ol>
   <p class="esame-nota">«Si arriva a» è il voto di chi fa tutto giusto fino a quella fascia. In scuro, i punti della fascia.</p>
-  <p class="esame-parte">Seconda parte · una domanda aperta</p>
-  <div class="esame-riga esame-aperta"><span class="nome">Domanda aperta</span><span class="punti"></span><span class="traccia" aria-hidden="true"><span class="vuoto"></span><span class="da28"></span></span><span class="voto lode">lode</span></div>
-  <p class="esame-nota">Viene letta per chi ha almeno 28 nelle domande chiuse. Una buona risposta vale la lode.</p>
+  <p class="esame-cosa"><span class="etichetta">Su che cosa</span> Soprattutto le dispense. I due libri capitano una o due volte, su qualcosa di molto generale.</p>
+  <p class="esame-parte">Domanda aperta</p>
+  <div class="esame-riga esame-aperta"><span class="nome">Una domanda</span><span class="punti"></span><span class="traccia" aria-hidden="true"><span class="vuoto"></span><span class="da28"></span></span><span class="voto lode">fino alla lode</span></div>
+  <p class="esame-nota">Viene letta per chi ha almeno 28 nel corpo dell’esame. Può alzare il voto, per esempio da 28 a 29, e fatta bene vale la lode.</p>
+  <p class="esame-cosa"><span class="etichetta">Su che cosa</span> Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre (un esempio è <a href="#la-domanda-aperta">più sotto</a>).</p>
 </div>
 ```
 
-Le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
-
-La domanda aperta può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre (un esempio è [più sotto](#la-domanda-aperta)).
+Le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella prima fascia può comunque prendere i punti delle fasce successive.
 
 ## Programma
 
@@ -36,7 +38,7 @@ Il programma d’esame comprende:
 - Domaneschi, Filippo e Carlo Penco (2016). *Come non detto. Usi e abusi dei sottintesi*. Roma-Bari: Laterza;
 - Moro, Andrea (2017). *Le lingue impossibili*. Edizione italiana a cura di Nicola Del Maschio. Milano: Raffaello Cortina Editore.
 
-Le domande chiuse riguardano soprattutto le dispense; al massimo una o due toccano qualcosa di molto generale dei libri. I due libri vanno conosciuti in molto minor dettaglio, come detto a lezione. Le nozioni importanti sono nelle tabelle più sotto, capitolo per capitolo.
+I due libri vanno conosciuti in molto minor dettaglio delle dispense, come detto a lezione. Capitano una o due volte nel corpo dell’esame, su qualcosa di molto generale, e nella domanda aperta.
 
 ## Come prepararsi
 
@@ -47,6 +49,8 @@ Rileggere e sottolineare è solo una parte della preparazione a un esame. L’al
 Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] in fondo alla pagina).
 
 ## I due libri: nozioni importanti
+
+Per la parte frontale del corso non c’è una tabella, perché ci sono già le dispense. Le tabelle qui sotto danno le nozioni importanti dei due libri, capitolo per capitolo.
 
 ### *Le lingue impossibili*
 
