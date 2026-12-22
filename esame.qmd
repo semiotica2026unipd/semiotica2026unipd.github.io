@@ -6,15 +6,15 @@ title: "Esame"
 
 Quasi sicuramente la prova scritta si svolgerà al computer. La conferma arriverà a metà gennaio, ma la struttura sarà la stessa in ogni caso. La prova dura al massimo due ore.
 
-La prima parte è fatta di domande chiuse, divise in cinque fasce di difficoltà crescente. Ogni fascia vale un certo numero di punti, per un totale di 30.
+La prima parte è fatta di domande chiuse, divise in cinque fasce di difficoltà crescente. Facendo tutto giusto fino a una certa fascia, si arriva al voto indicato.
 
-| Fascia | Punti |
+| Fascia | Si arriva a |
 |---|---|
 | Facile | 18 |
-| Medio-facile | 6 |
-| Media | 3 |
-| Difficile | 2 |
-| Molto difficile | 1 |
+| Medio-facile | 24 |
+| Media | 27 |
+| Difficile | 29 |
+| Molto difficile | 30 |
 
 I punti si sommano e le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
 
