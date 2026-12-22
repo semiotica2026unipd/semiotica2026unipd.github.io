@@ -326,7 +326,7 @@
 <tr data-date="2027-01-11" class="week-start">
 <td class="settimana-cell" headers="cal-settimana" rowspan="3">16</td>
 <td class="data-cell" headers="cal-data">Lunedì 11 gennaio</td>
-<td class="argomento-cell" headers="cal-argomento">No lezione — il ripasso è spostato a martedì 12 gennaio</td>
+<td class="argomento-cell" headers="cal-argomento">No lezione — Seminario di ricerca del docente (il ripasso è spostato a martedì 12)</td>
 <td class="slides-cell" headers="cal-slides"><span class="material-icon unavailable" role="img" aria-label="Slide — Lunedì 11 gennaio — non disponibili" title="Slide — Lunedì 11 gennaio — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>

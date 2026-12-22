@@ -36,7 +36,7 @@ Conviene partire dalle dispense e dagli specchietti «Riepilogo e nozioni import
 
 Rileggere e sottolineare è solo una parte della preparazione a un esame. L’altra parte è lavorare attivamente sul materiale: interrogarsi da soli, inventarsi delle domande e rispondere, organizzare le nozioni in una mappa, rifare gli esercizi senza guardare le soluzioni (si veda ad esempio \[1\], \[2\] qui sotto).
 
-Per i capitoli che hanno esercizi, è importante saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] qui sotto).
+Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] qui sotto).
 
 \[1\] [Studying 101: Study smarter not harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/)
 
@@ -75,7 +75,7 @@ Per i capitoli che hanno esercizi, è importante saperli fare. L’obiettivo è 
 
 ## La domanda aperta
 
-Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiede probabilmente di rifletterci e di andare oltre. Un esempio:
+Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre. Un esempio:
 
 > Alla fine del capitolo 6 Moro dice che le lingue impossibili non sono meno reali di quelle possibili, perché servono a circoscrivere e a capire la facoltà umana del linguaggio. Si discuta questa affermazione e la si metta in relazione con gli errori di ragionamento descritti in *Come non detto*, capitolo 5. Ci aspettiamo errori di ragionamento di ogni genere dagli esseri umani?
 
