@@ -18,7 +18,7 @@ La prima parte è fatta di domande chiuse, divise in cinque fasce di difficoltà
 
 I punti si sommano e le fasce sono indipendenti. Tutte le domande vengono corrette per tutti, quindi chi sbaglia qualcosa nella fascia facile può comunque prendere i punti delle fasce successive.
 
-La seconda parte è una domanda aperta. Viene letta per chi ha almeno 28 nelle domande chiuse, e una buona risposta vale la lode.
+La seconda parte è una domanda aperta. Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre (un esempio è [più sotto](#la-domanda-aperta)). Viene letta per chi ha almeno 28 nelle domande chiuse, e una buona risposta vale la lode.
 
 ## Programma
 
@@ -34,15 +34,9 @@ Le domande chiuse riguardano soprattutto le dispense; al massimo una o due tocca
 
 Conviene partire dalle dispense e dagli specchietti «Riepilogo e nozioni importanti» alla fine dei capitoli.
 
-Rileggere e sottolineare è solo una parte della preparazione a un esame. L’altra parte è lavorare attivamente sul materiale: interrogarsi da soli, inventarsi delle domande e rispondere, organizzare le nozioni in una mappa, rifare gli esercizi senza guardare le soluzioni (si veda ad esempio \[1\], \[2\] qui sotto).
+Rileggere e sottolineare è solo una parte della preparazione a un esame. L’altra parte è lavorare attivamente sul materiale: interrogarsi da soli, inventarsi delle domande e rispondere, organizzare le nozioni in una mappa, rifare gli esercizi senza guardare le soluzioni (si veda ad esempio \[1\], \[2\] in fondo alla pagina).
 
-Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] qui sotto).
-
-\[1\] [Studying 101: Study smarter not harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/)
-
-\[2\] [Ripasso per l’esame finale di un corso universitario di linguistica](https://users.castle.unc.edu/~jlsmith/ling200/review-final.html)
-
-\[3\] [Study tips for linguistics classes](https://pressbooks.openedmb.ca/wordandsentencestructures/chapter/study-tips-for-linguistics-classes/)
+Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obiettivo è saper applicare quello che si è imparato a esempi nuovi, quindi conviene provare prima da soli e guardare le soluzioni solo alla fine (si veda \[3\] in fondo alla pagina).
 
 ## I due libri: nozioni importanti
 
@@ -75,7 +69,7 @@ Per i capitoli che hanno esercizi, bisogna assicurarsi di saperli fare. L’obie
 
 ## La domanda aperta
 
-Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chiederà probabilmente di rifletterci e di andare oltre. Un esempio:
+Un esempio:
 
 > Alla fine del capitolo 6 Moro dice che le lingue impossibili non sono meno reali di quelle possibili, perché servono a circoscrivere e a capire la facoltà umana del linguaggio. Si discuta questa affermazione e la si metta in relazione con gli errori di ragionamento descritti in *Come non detto*, capitolo 5. Ci aspettiamo errori di ragionamento di ogni genere dagli esseri umani?
 
@@ -86,3 +80,11 @@ Può collegare nozioni delle dispense, di uno dei due libri o di entrambi, e chi
 ## Appelli
 
 Le date e i dettagli degli appelli saranno pubblicati in questa sezione.
+
+---
+
+\[1\] [Studying 101: Study smarter not harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/)
+
+\[2\] [Ripasso per l’esame finale di un corso universitario di linguistica](https://users.castle.unc.edu/~jlsmith/ling200/review-final.html)
+
+\[3\] [Study tips for linguistics classes](https://pressbooks.openedmb.ca/wordandsentencestructures/chapter/study-tips-for-linguistics-classes/)
