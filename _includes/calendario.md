@@ -277,7 +277,7 @@
 <td class="settimana-cell" headers="cal-settimana" rowspan="3">12</td>
 <td class="data-cell" headers="cal-data">Lunedì 14 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 11: cap. 4, §§ 1–5 di <em>Come non detto</em>.</span><span class="presentation-group">Gruppo 12: cap. 4, §§ 6–8 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/1Hb2OTHN24gZ70G-17kFh8hU7p5cK9th0/view?usp=sharing" aria-label="Materiali — Lezione del 14 dicembre" title="Materiali — Lezione del 14 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-12-14" aria-label="Materiali — Lezione del 14 dicembre" title="Materiali — Lezione del 14 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
