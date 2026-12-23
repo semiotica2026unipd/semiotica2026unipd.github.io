@@ -1,16 +1,16 @@
-| Data | Gruppo | Letture assegnate |
-| :--- | :--- | :--- |
-| Martedì 3 novembre | 1 | capp. 1–2 di *Le lingue impossibili*. |
-| Martedì 3 novembre | 2 | capp. 3–4 di *Le lingue impossibili*. |
-| Mercoledì 4 novembre | 3 | capp. 5–6 di *Le lingue impossibili*. |
-| Mercoledì 4 novembre | 4 | capp. 7–8 di *Le lingue impossibili*. |
-| Mercoledì 11 novembre | 5 | capp. 9–11 di *Le lingue impossibili*. |
-| Mercoledì 11 novembre | 6 | cap. 1, §§ 1–4 di *Come non detto*. |
-| Lunedì 30 novembre | 7 | cap. 1, § 5 e cap. 2, §§ 1–3 di *Come non detto*. |
-| Lunedì 30 novembre | 8 | cap. 2, §§ 4–6 di *Come non detto*. |
-| Lunedì 7 dicembre | 9 | cap. 3, §§ 1–3 di *Come non detto*. |
-| Lunedì 7 dicembre | 10 | cap. 3, §§ 4–6 di *Come non detto*. |
-| Lunedì 14 dicembre | 11 | cap. 4, §§ 1–5 di *Come non detto*. |
-| Lunedì 14 dicembre | 12 | cap. 4, §§ 6–8 di *Come non detto*. |
-| Martedì 15 dicembre | 13 | cap. 5 di *Come non detto*, fino alla sezione sull’argomento *ad hominem* inclusa. |
-| Martedì 15 dicembre | 14 | cap. 5, dalla sezione *Post hoc ergo propter hoc*, e cap. 6 di *Come non detto*. |
+| Data | Gruppo | Letture assegnate | Slide |
+| :--- | :--- | :--- | :--- |
+| Martedì 3 novembre | 1 | capp. 1–2 di *Le lingue impossibili*. | <a class="material-icon" href="https://drive.google.com/file/d/1vlLEGiNfTiSZiP7PnDENNzrdGEBN26zn/view?usp=sharing" aria-label="Slide del gruppo 1" title="Slide del gruppo 1"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Martedì 3 novembre | 2 | capp. 3–4 di *Le lingue impossibili*. | <a class="material-icon" href="https://drive.google.com/file/d/1fNJ5PbJp-cm_hf0HjlmLiIDj7gFHd_5y/view?usp=sharing" aria-label="Slide del gruppo 2" title="Slide del gruppo 2"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Mercoledì 4 novembre | 3 | capp. 5–6 di *Le lingue impossibili*. | <a class="material-icon" href="https://drive.google.com/file/d/1FsIJDnaXjS7ch3oThYbRqrNmSRtJ5hfc/view?usp=sharing" aria-label="Slide del gruppo 3" title="Slide del gruppo 3"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Mercoledì 4 novembre | 4 | capp. 7–8 di *Le lingue impossibili*. | <a class="material-icon" href="https://drive.google.com/file/d/11mJbr2HjYN7s45XNGzsoxFhibz9mBfEn/view?usp=sharing" aria-label="Slide del gruppo 4" title="Slide del gruppo 4"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Mercoledì 11 novembre | 5 | capp. 9–11 di *Le lingue impossibili*. | <a class="material-icon" href="https://drive.google.com/file/d/1xDbv6DAuQl-k2th_U80W9IukhwZKTh_S/view?usp=sharing" aria-label="Slide del gruppo 5" title="Slide del gruppo 5"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Mercoledì 11 novembre | 6 | cap. 1, §§ 1–4 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/1zqxkEUQT-BdMDVRBBIrNrXHP6imDlfzP/view?usp=sharing" aria-label="Slide del gruppo 6" title="Slide del gruppo 6"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Lunedì 30 novembre | 7 | cap. 1, § 5 e cap. 2, §§ 1–3 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/1UbR-BdTaYPvrXoy_42-2VURsdOKB6ek0/view?usp=sharing" aria-label="Slide del gruppo 7" title="Slide del gruppo 7"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Lunedì 30 novembre | 8 | cap. 2, §§ 4–6 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/1FsIWRFLy4AMoifcOCkbOij0cbynhSjDM/view?usp=sharing" aria-label="Slide del gruppo 8" title="Slide del gruppo 8"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Lunedì 7 dicembre | 9 | cap. 3, §§ 1–3 di *Come non detto*. | <span class="material-icon unavailable" role="img" aria-label="Slide del gruppo 9 — non disponibili" title="Slide del gruppo 9 — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span> |
+| Lunedì 7 dicembre | 10 | cap. 3, §§ 4–6 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/13FADgykSlmth55OUbhWmsQxEkHAmna6l/view?usp=sharing" aria-label="Slide del gruppo 10" title="Slide del gruppo 10"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Lunedì 14 dicembre | 11 | cap. 4, §§ 1–5 di *Come non detto*. | <span class="material-icon unavailable" role="img" aria-label="Slide del gruppo 11 — non disponibili" title="Slide del gruppo 11 — non disponibili"><span class="bi bi-easel" aria-hidden="true"></span></span> |
+| Lunedì 14 dicembre | 12 | cap. 4, §§ 6–8 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/1Hb2OTHN24gZ70G-17kFh8hU7p5cK9th0/view?usp=sharing" aria-label="Slide del gruppo 12" title="Slide del gruppo 12"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Martedì 15 dicembre | 13 | cap. 5 di *Come non detto*, fino alla sezione sull’argomento *ad hominem* inclusa. | <a class="material-icon" href="https://drive.google.com/file/d/1I-oUF9MJPk_PjYBor4iSCOt_6nQ9DRDy/view?usp=sharing" aria-label="Slide del gruppo 13" title="Slide del gruppo 13"><span class="bi bi-easel" aria-hidden="true"></span></a> |
+| Martedì 15 dicembre | 14 | cap. 5, dalla sezione *Post hoc ergo propter hoc*, e cap. 6 di *Come non detto*. | <a class="material-icon" href="https://drive.google.com/file/d/19sPNH8HbaEquu5-t0Nwyu52qVFBgTdEW/view?usp=sharing" aria-label="Slide del gruppo 14" title="Slide del gruppo 14"><span class="bi bi-easel" aria-hidden="true"></span></a> |

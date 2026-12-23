@@ -154,6 +154,34 @@ Lunedì 2 novembre 2026
 
 ::: {.lesson-entry}
 ::: {.lesson-date}
+Martedì 3 novembre 2026
+:::
+
+## Lezione del 3 novembre. Presentazioni. {#presentazioni-2026-11-03}
+
+
+
+- [Slide preparate e presentate dal gruppo 1](https://drive.google.com/file/d/1vlLEGiNfTiSZiP7PnDENNzrdGEBN26zn/view?usp=sharing)
+- [Slide preparate e presentate dal gruppo 2](https://drive.google.com/file/d/1fNJ5PbJp-cm_hf0HjlmLiIDj7gFHd_5y/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Mercoledì 4 novembre 2026
+:::
+
+## Lezione del 4 novembre. Presentazioni. {#presentazioni-2026-11-04}
+
+
+
+- [Slide preparate e presentate dal gruppo 3](https://drive.google.com/file/d/1FsIJDnaXjS7ch3oThYbRqrNmSRtJ5hfc/view?usp=sharing)
+- [Slide preparate e presentate dal gruppo 4](https://drive.google.com/file/d/11mJbr2HjYN7s45XNGzsoxFhibz9mBfEn/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
 Lunedì 9 novembre 2026
 :::
 
@@ -178,6 +206,20 @@ Martedì 10 novembre 2026
 - [Slide – Pragmatica 2 rivista](https://drive.google.com/file/d/1tcRqZyStQLInKLIeuomvvY5FHEDyLrqp/view?usp=sharing)
 - [Correzione – La gara di Lea](https://drive.google.com/file/d/1ZGBnDd06vz8fk_8e-kh3W-9YQUCluRQ0/view?usp=sharing)
 - [Dispensa: Pragmatica](https://drive.google.com/file/d/1vsSbGGeXPhSFFtxaWutKlHdgbxCI37yv/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Mercoledì 11 novembre 2026
+:::
+
+## Lezione del 11 novembre. Presentazioni. {#presentazioni-2026-11-11}
+
+
+
+- [Slide preparate e presentate dal gruppo 5](https://drive.google.com/file/d/1xDbv6DAuQl-k2th_U80W9IukhwZKTh_S/view?usp=sharing)
+- [Slide preparate e presentate dal gruppo 6](https://drive.google.com/file/d/1zqxkEUQT-BdMDVRBBIrNrXHP6imDlfzP/view?usp=sharing)
 
 :::
 
@@ -241,6 +283,20 @@ Mercoledì 25 novembre 2026
 
 ::: {.lesson-entry}
 ::: {.lesson-date}
+Lunedì 30 novembre 2026
+:::
+
+## Lezione del 30 novembre. Presentazioni. {#presentazioni-2026-11-30}
+
+
+
+- [Slide preparate e presentate dal gruppo 7](https://drive.google.com/file/d/1UbR-BdTaYPvrXoy_42-2VURsdOKB6ek0/view?usp=sharing)
+- [Slide preparate e presentate dal gruppo 8](https://drive.google.com/file/d/1FsIWRFLy4AMoifcOCkbOij0cbynhSjDM/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
 Martedì 1 dicembre 2026
 :::
 
@@ -255,6 +311,19 @@ Martedì 1 dicembre 2026
 
 ::: {.lesson-entry}
 ::: {.lesson-date}
+Lunedì 7 dicembre 2026
+:::
+
+## Lezione del 7 dicembre. Presentazioni. {#presentazioni-2026-12-07}
+
+
+
+- [Slide preparate e presentate dal gruppo 10](https://drive.google.com/file/d/13FADgykSlmth55OUbhWmsQxEkHAmna6l/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
 Mercoledì 9 dicembre 2026
 :::
 
@@ -264,5 +333,32 @@ Mercoledì 9 dicembre 2026
 
 - [Slide – Sociolinguistica II](https://drive.google.com/file/d/1ONwdVRfsHezyN6ePpnzHMYj6H0TXcHEv/view?usp=sharing)
 - [Dispensa: Sociolinguistica](https://drive.google.com/file/d/1kABmxY6zOtppCAdsX2SiCbbAyS_QrKdq/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Lunedì 14 dicembre 2026
+:::
+
+## Lezione del 14 dicembre. Presentazioni. {#presentazioni-2026-12-14}
+
+
+
+- [Slide preparate e presentate dal gruppo 12](https://drive.google.com/file/d/1Hb2OTHN24gZ70G-17kFh8hU7p5cK9th0/view?usp=sharing)
+
+:::
+
+::: {.lesson-entry}
+::: {.lesson-date}
+Martedì 15 dicembre 2026
+:::
+
+## Lezione del 15 dicembre. Presentazioni. {#presentazioni-2026-12-15}
+
+
+
+- [Slide preparate e presentate dal gruppo 13](https://drive.google.com/file/d/1I-oUF9MJPk_PjYBor4iSCOt_6nQ9DRDy/view?usp=sharing)
+- [Slide preparate e presentate dal gruppo 14](https://drive.google.com/file/d/19sPNH8HbaEquu5-t0Nwyu52qVFBgTdEW/view?usp=sharing)
 
 :::

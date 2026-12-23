@@ -41,6 +41,8 @@ for material in materials:
     for day in material['dates']:
         if day in slides: raise ValueError('Materiali duplicati per una lezione.')
         slides[day] = material
+# Slide delle presentazioni, indicate per numero di gruppo.
+group_slides = {file['group']: file['href'] for material in materials for file in material['files'] if file.get('group')}
 dates = [date.fromisoformat(row['data']) if row['data'] else None for row in events]
 scheduled_dates = [day for day in dates if day is not None]
 if len(scheduled_dates)!=len(set(scheduled_dates)):
@@ -147,7 +149,9 @@ for row,day in zip(events,dates):
         topic=f'<a href="{escape(row["collegamento"],quote=True)}">{topic}</a>'
     for group,reading in groups(row):
         topic+=f'<span class="presentation-group">Gruppo {group}: {italic(reading)}</span>'
-        presentations.append([date_text,group,reading])
+        group_href = group_slides.get(group)
+        presentations.append([date_text,group,reading,
+            icon('slides',f'Slide del gruppo {group}' + ('' if group_href else ' — non disponibili'),group_href)])
     material=slides.get(key)
     target = slide_target(material)
     label = f'Slide — {full_date(day)} — non disponibili'
@@ -191,7 +195,7 @@ for row,day in zip(events,dates):
 includes=ROOT/'_includes';includes.mkdir(exist_ok=True)
 for name,content in {
  'calendario.md':calendar_table(calendar),
- 'presentazioni.md':table(['Data','Gruppo','Letture assegnate'],presentations),
+ 'presentazioni.md':table(['Data','Gruppo','Letture assegnate','Slide'],presentations),
  'lezioni.md':'\n'.join(entries),
 }.items():(includes/name).write_text(content,encoding='utf-8')
 lesson_count = sum(row['lezione']=='si' for row in events)
