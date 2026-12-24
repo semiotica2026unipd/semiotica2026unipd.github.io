@@ -138,7 +138,7 @@
 <tr data-date="2026-11-03">
 <td class="data-cell" headers="cal-data">Martedì 3 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 1: capp. 1–2 di <em>Le lingue impossibili</em>.</span><span class="presentation-group">Gruppo 2: capp. 3–4 di <em>Le lingue impossibili</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-11-03" aria-label="Materiali — Lezione del 3 novembre" title="Materiali — Lezione del 3 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/1vlLEGiNfTiSZiP7PnDENNzrdGEBN26zn/view?usp=sharing">Slide del gruppo&nbsp;1</a><a class="group-slides" href="https://drive.google.com/file/d/1fNJ5PbJp-cm_hf0HjlmLiIDj7gFHd_5y/view?usp=sharing">Slide del gruppo&nbsp;2</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
@@ -146,7 +146,7 @@
 <tr data-date="2026-11-04">
 <td class="data-cell" headers="cal-data">Mercoledì 4 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 3: capp. 5–6 di <em>Le lingue impossibili</em>.</span><span class="presentation-group">Gruppo 4: capp. 7–8 di <em>Le lingue impossibili</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-11-04" aria-label="Materiali — Lezione del 4 novembre" title="Materiali — Lezione del 4 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/1FsIJDnaXjS7ch3oThYbRqrNmSRtJ5hfc/view?usp=sharing">Slide del gruppo&nbsp;3</a><a class="group-slides" href="https://drive.google.com/file/d/11mJbr2HjYN7s45XNGzsoxFhibz9mBfEn/view?usp=sharing">Slide del gruppo&nbsp;4</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 5 e 6.</span></td>
@@ -170,7 +170,7 @@
 <tr data-date="2026-11-11">
 <td class="data-cell" headers="cal-data">Mercoledì 11 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 5: capp. 9–11 di <em>Le lingue impossibili</em>.</span><span class="presentation-group">Gruppo 6: cap. 1, §§ 1–4 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-11-11" aria-label="Materiali — Lezione del 11 novembre" title="Materiali — Lezione del 11 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/1xDbv6DAuQl-k2th_U80W9IukhwZKTh_S/view?usp=sharing">Slide del gruppo&nbsp;5</a><a class="group-slides" href="https://drive.google.com/file/d/1zqxkEUQT-BdMDVRBBIrNrXHP6imDlfzP/view?usp=sharing">Slide del gruppo&nbsp;6</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
@@ -227,7 +227,7 @@
 <td class="settimana-cell" headers="cal-settimana" rowspan="3">10</td>
 <td class="data-cell" headers="cal-data">Lunedì 30 novembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 7: cap. 1, § 5 e cap. 2, §§ 1–3 di <em>Come non detto</em>.</span><span class="presentation-group">Gruppo 8: cap. 2, §§ 4–6 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-11-30" aria-label="Materiali — Lezione del 30 novembre" title="Materiali — Lezione del 30 novembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/1UbR-BdTaYPvrXoy_42-2VURsdOKB6ek0/view?usp=sharing">Slide del gruppo&nbsp;7</a><a class="group-slides" href="https://drive.google.com/file/d/1FsIWRFLy4AMoifcOCkbOij0cbynhSjDM/view?usp=sharing">Slide del gruppo&nbsp;8</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 9 e 10.</span></td>
@@ -252,7 +252,7 @@
 <td class="settimana-cell" headers="cal-settimana" rowspan="3">11</td>
 <td class="data-cell" headers="cal-data">Lunedì 7 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 9: cap. 3, §§ 1–3 di <em>Come non detto</em>.</span><span class="presentation-group">Gruppo 10: cap. 3, §§ 4–6 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="https://drive.google.com/file/d/13FADgykSlmth55OUbhWmsQxEkHAmna6l/view?usp=sharing" aria-label="Materiali — Lezione del 7 dicembre" title="Materiali — Lezione del 7 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/13FADgykSlmth55OUbhWmsQxEkHAmna6l/view?usp=sharing">Slide del gruppo&nbsp;10</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 11 e 12.</span><br><span class="deadline"><span class="deadline-icon" aria-hidden="true">💬</span> Postare sul blog domande o commenti per i gruppi 13 e 14.</span></td>
@@ -277,7 +277,7 @@
 <td class="settimana-cell" headers="cal-settimana" rowspan="3">12</td>
 <td class="data-cell" headers="cal-data">Lunedì 14 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 11: cap. 4, §§ 1–5 di <em>Come non detto</em>.</span><span class="presentation-group">Gruppo 12: cap. 4, §§ 6–8 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-12-14" aria-label="Materiali — Lezione del 14 dicembre" title="Materiali — Lezione del 14 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/12e_FnX0_FLIf7rzhgoR3IiNu21VtvcI6/view?usp=sharing">Slide del gruppo&nbsp;11</a><a class="group-slides" href="https://drive.google.com/file/d/1Hb2OTHN24gZ70G-17kFh8hU7p5cK9th0/view?usp=sharing">Slide del gruppo&nbsp;12</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>
@@ -285,7 +285,7 @@
 <tr data-date="2026-12-15">
 <td class="data-cell" headers="cal-data">Martedì 15 dicembre</td>
 <td class="argomento-cell" headers="cal-argomento">Presentazioni.<span class="presentation-group">Gruppo 13: cap. 5 di <em>Come non detto</em>, fino alla sezione sull’argomento <em>ad hominem</em> inclusa.</span><span class="presentation-group">Gruppo 14: cap. 5, dalla sezione <em>Post hoc ergo propter hoc</em>, e cap. 6 di <em>Come non detto</em>.</span></td>
-<td class="slides-cell" headers="cal-slides"><a class="material-icon" href="lezioni.html#presentazioni-2026-12-15" aria-label="Materiali — Lezione del 15 dicembre" title="Materiali — Lezione del 15 dicembre"><span class="bi bi-easel" aria-hidden="true"></span></a></td>
+<td class="slides-cell" headers="cal-slides"><a class="group-slides" href="https://drive.google.com/file/d/1I-oUF9MJPk_PjYBor4iSCOt_6nQ9DRDy/view?usp=sharing">Slide del gruppo&nbsp;13</a><a class="group-slides" href="https://drive.google.com/file/d/19sPNH8HbaEquu5-t0Nwyu52qVFBgTdEW/view?usp=sharing">Slide del gruppo&nbsp;14</a></td>
 <td class="dispensa-cell" headers="cal-dispensa"><span class="material-icon unavailable" role="img" aria-label="Dispensa non disponibile" title="Dispensa non disponibile"><span class="bi bi-file-earmark-pdf" aria-hidden="true"></span></span></td>
 <td class="esercizi-cell" headers="cal-esercizi"></td>
 <td class="compiti-cell" headers="cal-compiti"></td>

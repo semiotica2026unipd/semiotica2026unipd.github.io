@@ -98,6 +98,12 @@ def exercise_link(file):
             '<span class="bi bi-file-earmark-pdf" aria-hidden="true"></span> '
             f'{escape(file["label"])}</a>')
 
+def group_slide_links(material):
+    """Slide fatte dai gruppi: un collegamento per gruppo, con il testo che dice di chi sono."""
+    if not material or not all(file.get('group') for file in material['files']): return None
+    return ''.join(f'<a class="group-slides" href="{escape(file["href"],quote=True)}">Slide del gruppo&nbsp;{escape(file["group"])}</a>'
+                   for file in material['files'])
+
 def slide_target(material):
     if not material: return None
     return material['files'][0]['href'] if len(material['files']) == 1 else f"lezioni.html#{material['id']}"
@@ -157,7 +163,7 @@ for row,day in zip(events,dates):
     label = f'Slide — {full_date(day)} — non disponibili'
     if material:
         label = f"Materiali — {material['title']}"
-    slide=icon('slides',label,target)
+    slide=group_slide_links(material) or icon('slides',label,target)
     name,pdf=HANDOUTS.get(key,('Dispensa non disponibile',None))
     handout=icon('dispensa',name,pdf)
     exercise_links='<br>'.join(exercise_link(file) for file in exercises.get(key,[]))

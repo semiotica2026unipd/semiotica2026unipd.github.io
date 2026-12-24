@@ -105,16 +105,18 @@ a.material-icon:hover { background: #f0e7f0; border-radius: .25rem; }
 .course-schedule table colgroup { display: none; }
 .course-schedule #cal-settimana { width: 8%; text-align: center; }
 .course-schedule #cal-data { width: 11%; }
-.course-schedule #cal-argomento { width: 35%; }
-.course-schedule #cal-slides { width: 6%; }
+.course-schedule #cal-argomento { width: 33%; }
+.course-schedule #cal-slides { width: 9%; }
 .course-schedule #cal-dispensa { width: 7%; }
-.course-schedule #cal-esercizi { width: 13%; }
+.course-schedule #cal-esercizi { width: 12%; }
 .course-schedule #cal-compiti { width: 20%; }
 .course-schedule #cal-esercizi, .course-schedule td.esercizi-cell { text-align: center !important; }
 .course-schedule td.data-cell { white-space: normal; }
 .course-schedule td.settimana-cell { text-align: center; vertical-align: middle; font-variant-numeric: tabular-nums; background: #fff; }
 .course-schedule tr.week-start > td { border-top: 3px solid #4d5458; }
 .course-schedule .presentation-group { display: block; margin-top: .45rem; }
+.course-schedule .group-slides { display: block; line-height: 1.25; }
+.course-schedule .group-slides + .group-slides { margin-top: .5rem; }
 .group-schedule th { font-weight: 500; }
 @media (min-width: 992px) {
   .sidebar-logo { width: 80%; max-width: 176px; }
